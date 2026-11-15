@@ -1,0 +1,2 @@
+# livarix
+Static site
